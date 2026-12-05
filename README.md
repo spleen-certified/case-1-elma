@@ -7,7 +7,5 @@
 Запуск из общей папки проекта:
 
 ```sh
-python3 case_1_elma/analyze.py
+python3 analyze.py
 ```
-
-Исходный журнал находится в `data/events.csv`, условие — в `assignment/`. При запуске результаты в `results/` пересчитываются. Требования к Python и открытию CSV указаны в [общем README](../README.md).
